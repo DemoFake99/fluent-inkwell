@@ -30,7 +30,7 @@ class _CustomInkWellState extends State<CustomInkWell> {
   Widget build(BuildContext context) {
     return AnimatedPadding(
       padding: const EdgeInsets.all(0),
-      duration: const Duration(milliseconds: 300),
+      duration: const Duration(milliseconds: 500),
       child: HoverButton(
         onPressed: widget.onTap,
         onFocusChange: (focus) {
